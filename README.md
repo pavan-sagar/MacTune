@@ -10,7 +10,7 @@ that is clearly marked as safe.
 
 [Latest release](https://github.com/pavan-sagar/MacTune/releases/latest)
 
-- macOS 12 or newer, Intel. Built and verified on a MacBookAir7,2.
+- macOS 12 or newer, Intel. Built and verified on a MacBook Air 2017.
 - Unzip, then open `MacTune.app`.
 - The build is ad-hoc signed, not notarized. On first open, right-click the app
   and choose **Open**, or run `xattr -dr com.apple.quarantine MacTune.app`.
