@@ -85,3 +85,7 @@ Air; the helper stays below 1%.
 - Not sandboxed, because it needs full process visibility and a root helper.
 - Access is ad-hoc signed. Sign and notarize before wider distribution.
 - Sensor names vary by model; missing sensors display `—` rather than a guess.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
